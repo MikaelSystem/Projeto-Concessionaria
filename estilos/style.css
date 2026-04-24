@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+  --primary: #d32f2f;       /* Vermelho para botões e chamadas */
+  --secondary: #263238;     /* Azul acinzentado escuro para menus */
+  --bg-light: #f5f5f5;      /* Cinza quase branco para o fundo */
+  --text-main: #212121;     /* Cinza escuro para leitura */
+  --white: #ffffff;         /* Branco puro para cards e seções */
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding: 20px 50px;
+        background-color: #263238;
+        color: white;
+}
+
+nav.nav-menu>div.grupo-links>a.nav-items {
+    color: white;
+    text-decoration: none;
+        padding: 10px;
+        background-color: var(--primary);
+}
+
+main.main-container {
+    display: flex;
+    
+    align-items: flex-start;
+    padding: 20px;
+    border: 1px solid;
+}
+
+.barra-lateral {
+    border: 1px solid red;
+
+
+    width: 200px;
+    padding: 20px;
+    background-color: #263238;
+    color: #f5f5f5;
+}
+
+.conteudo {
+    margin-left: 10px;
+}
+
+.search-bar {
+    height: 30px;
+    margin-left: 20px;
+    padding: 10px;
+}
+
+img {
+    width: 220px;
+}
+
+.lista-carros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    text-align: center;
+    font-size: 20px;
+}
+
+
+
