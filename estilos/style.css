@@ -19,6 +19,31 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-.main-header {
+.main-nav {
+    border: 1px solid;
+    padding: 10px;
+}
+
+.nav-items {
+    border: 1px solid;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
     display: flex;
+    gap: 10px;
+    justify-content: start;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+div.ad {
+    border: 1px solid;
+    margin-top: 10px;
+    padding: 20px;
+    background-color: #2121211d;
 }
